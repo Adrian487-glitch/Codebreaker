@@ -1,0 +1,16 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 2rem;
+}
+.panel {
+  display: flex;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+.log {
+  list-style: none;
+  padding: 0;
+}
+.log li {
+  padding: 0.25rem 0;
+}

@@ -15,5 +15,8 @@
   "bugs": {
     "url": "https://github.com/Adrian487-glitch/Codebreaker/issues"
   },
-  "homepage": "https://github.com/Adrian487-glitch/Codebreaker#readme"
+  "homepage": "https://github.com/Adrian487-glitch/Codebreaker#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
 }

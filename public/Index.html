@@ -1,9 +1,22 @@
 <!doctype html>
-<html lang="en">
+<html lang="no">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <meta charset="utf-8" />
+    <title>Codebreaker</title>
+    <link rel="stylesheet" href="Include/Style.css" />
   </head>
-  <body></body>
+  <body>
+    <h1>Codebreaker</h1>
+    <p>Maskinen har valgt en hemmelig 4-sifret kode. Gjett koden!</p>
+
+    <div class="panel">
+      <input id="guess" maxlength="4" placeholder="Fire siffer" />
+      <button id="btn-guess">Gjett</button>
+      <button id="btn-new">Ny kode</button>
+    </div>
+
+    <ul id="log" class="log"></ul>
+
+    <script src="Include/Game.js"></script>
+  </body>
 </html>
